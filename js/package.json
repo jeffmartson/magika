@@ -20,7 +20,7 @@
     "magika-js": "index.js"
   },
   "dependencies": {
-    "@tensorflow/tfjs": "^4.17.0"
+    "@tensorflow/tfjs": "^4.22.0"
   },
   "optionalDependencies": {
     "@tensorflow/tfjs-node": "^4.17.0",
