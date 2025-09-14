@@ -14,7 +14,7 @@
     "code-format": "prettier --write ."
   },
   "dependencies": {
-    "@mdi/font": "7.0.96",
+    "@mdi/font": "7.4.47",
     "highlight.js": "^11.9.0",
     "lodash": "^4.17.21",
     "markdown-it": "^14.0.0",
