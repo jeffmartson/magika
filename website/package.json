@@ -19,7 +19,7 @@
     "lodash": "^4.17.21",
     "markdown-it": "^14.0.0",
     "roboto-fontface": "*",
-    "vue": "^3.2.0",
+    "vue": "^3.5.19",
     "vue-router": "^4.0.0",
     "vuetify": "^3.5.3"
   },
